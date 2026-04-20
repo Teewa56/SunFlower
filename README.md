@@ -1,4 +1,4 @@
-# 🛡️ SuiShield
+# 🛡️ SunFlower
 ### On-Chain Smart Contract Security Intelligence for the Sui Ecosystem
 
 > **"Don't ape blind. Know before you go."**
@@ -25,7 +25,6 @@
 10. [Security Model](#-security-model)
 11. [User Flows](#-user-flows)
 12. [Dashboard & Analytics](#-dashboard--analytics)
-13. [Sponsor Alignment](#-sponsor-alignment)
 14. [Roadmap & Post-Hackathon Plan](#-roadmap--post-hackathon-plan)
 15. [Team](#-team)
 16. [Getting Started](#-getting-started)
@@ -650,24 +649,6 @@ Risk Score = (
 
 ---
 
-## 🤝 Sponsor Alignment
-
-SuiShield was built with the Sui Overflow 2026 sponsors in mind:
-
-### 🐋 Walrus (Headline Partner)
-SuiShield is a **flagship Walrus use case**. Audit PDFs live on Walrus permanently. The entire frontend is hosted on Walrus Sites. Private reports use Walrus Seal. Without Walrus, SuiShield cannot exist — the storage layer is not a feature, it's the foundation.
-
-### 🔐 OpenZeppelin (Prize Sponsor)
-OpenZeppelin is the gold standard for smart contract security. SuiShield is the infrastructure that makes OpenZeppelin-style security visible and verifiable on Sui. An OpenZeppelin attestation on SuiShield would instantly signal institutional-grade trust. We're building the trust layer that makes their audits discoverable.
-
-### 🦦 Ottersec (Prize Sponsor)
-Ottersec is one of the most respected auditing firms in the Sui/Solana ecosystem. SuiShield is literally built to amplify their work — every Ottersec audit gets a permanent, on-chain, user-facing badge. SuiShield gives Ottersec a verifiable public track record that no one can dispute or fake.
-
-### 🐚 Scallop (Community Award Sponsor)
-Scallop itself started at a Sui hackathon and is now one of the top DeFi protocols on Sui. SuiShield would make Scallop's own audit history permanently verifiable — Scallop has direct incentive to be on SuiShield. Their community of DeFi users are exactly the people who would use SuiShield every day.
-
----
-
 ## 🗺️ Roadmap & Post-Hackathon Plan
 
 ### Phase 1 — Hackathon MVP (Apr 16 – May 6, 2026)
@@ -707,16 +688,6 @@ Scallop itself started at a Sui hackathon and is now one of the top DeFi protoco
 | Enterprise API | Institutional-grade API access for funds, exchanges |
 | Sponsored Alerts | Protocols pay to send security updates to their subscriber base |
 | Insurance Partnerships | Revenue share with on-chain insurance providers |
-
----
-
-## 👥 Team
-
-| Name | Role | Skills |
-|------|------|--------|
-| [Your Name] | Full Stack + Smart Contracts | Sui Move, TypeScript, React |
-| [Teammate] | Frontend + Design | UI/UX, Tailwind, Walrus Sites |
-| [Teammate] | Backend + Indexer | Node.js, Sui SDK, Data Engineering |
 
 ---
 
